@@ -1,0 +1,44 @@
+{
+  "model": "p2x_dann_v2",
+  "group": "CL",
+  "stage": "S-train",
+  "metric": "mAP50_FL36C",
+  "value": 0.09896484823713232,
+  "baseline": 0.0,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.05
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-18 10:58:48",
+  "extra": {
+    "method": "dann",
+    "args": {
+      "method": "dann",
+      "name": "p2x_dann_v2",
+      "epochs": 30,
+      "lr": 0.0001,
+      "img": 608,
+      "bs": 2,
+      "accum": 4,
+      "eval_bs": 4,
+      "workers": 4,
+      "pbn_images": 1600,
+      "method_extra": "dann"
+    },
+    "params": 14434489,
+    "target_images": 4096,
+    "map50_fl36_clean": 0.5625711455617781,
+    "map50_fl36c_source_bn": 0.0,
+    "map50_fl36c_target_bn": 0.09896484823713232,
+    "note": "loss logged = detection loss on the labelled source; reference without DANN: base + target BN (AdaBN) = tent job map50_fl36c_bn_adapt",
+    "peak_vram_gb": 1.15,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 7.8510811981977895,
+  "last10_loss": 0.9070058151749739,
+  "steps": 61440,
+  "gpu_h": 1.348,
+  "end": "2026-12-18 12:19:41"
+}

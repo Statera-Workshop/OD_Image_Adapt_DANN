@@ -1,0 +1,11 @@
+{
+  "tag": "v1.0",
+  "assets": [
+    {
+      "file": "p2x_dann_v2_model.pth",
+      "run": "p2x_dann_v2",
+      "sha256": "b174a0e9658761a8729e1fabca2f15d7137a0f6b1e84a603485dbf4d1e14d79d",
+      "bytes": 57833574
+    }
+  ]
+}
